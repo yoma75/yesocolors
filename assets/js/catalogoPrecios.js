@@ -427,6 +427,34 @@ const piedras = [
     categoria: "premium",
     imagen: "./assets/img/imgCatalogo/piedra60.png",
   },
+  {
+    nombre: "Family",
+    codigo: "SC-061",
+    precio: 5000,
+    categoria: "premium",
+    imagen: "./assets/img/imgCatalogo/piedra61.png",
+  },
+  {
+    nombre: "Variadas c/u ",
+    codigo: "SC-062",
+    precio: 4500,
+    categoria: "premium",
+    imagen: "./assets/img/imgCatalogo/piedra62.png",
+  },
+  {
+    nombre: "Animales c/u",
+    codigo: "SC-063",
+    precio: 4500,
+    categoria: "premium",
+    imagen: "./assets/img/imgCatalogo/piedra63.png",
+  },
+  {
+    nombre: "Paisajes c/u",
+    codigo: "SC-064",
+    precio: 4500,
+    categoria: "premium",
+    imagen: "./assets/img/imgCatalogo/piedra64.png",
+  },
 ];
 
 // Renderizar piedras dinámicamente
